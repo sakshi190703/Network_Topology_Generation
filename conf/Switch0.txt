@@ -1,0 +1,4 @@
+DEVICE Switch0
+LINK Switch0 f0/1 PC0 eth0
+LINK Switch0 f0/2 PC1 eth0
+LINK Switch0 g0/1 Router0 g0/0

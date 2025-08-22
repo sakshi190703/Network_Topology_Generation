@@ -1,0 +1,8 @@
+- name: PC0
+  ip: 192.168.10.10
+  vlan: 10
+  demand_mbps: 200
+- name: PC1
+  ip: 192.168.10.20
+  vlan: 10
+  demand_mbps: 100
