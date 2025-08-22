@@ -2,8 +2,6 @@
 
 A Python tool that generates, validates, and analyzes network topologies from configuration files. Perfect companion for Cisco Packet Tracer designs!
 
-![Network Topology Example](out/topology.png)
-
 ## 🌟 Features
 
 - 📋 Parses network device configurations
@@ -100,10 +98,3 @@ LINK Router0 g0/1 Router1 g0/1
 - PyYAML
 - lxml
 
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
